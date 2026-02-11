@@ -1,0 +1,294 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom CSS */
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+    
+    body {
+        @apply bg-gray-900 text-gray-100 transition-colors duration-300;
+    }
+}
+
+@layer components {
+    .btn {
+        @apply px-4 py-2 rounded-lg font-medium transition-all duration-200 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-offset-gray-900;
+    }
+    
+    .btn-primary {
+        @apply bg-blue-600 hover:bg-blue-700 text-white focus:ring-blue-500;
+    }
+    
+    .btn-secondary {
+        @apply bg-gray-600 hover:bg-gray-700 text-white focus:ring-gray-500;
+    }
+    
+    .btn-success {
+        @apply bg-green-600 hover:bg-green-700 text-white focus:ring-green-500;
+    }
+    
+    .btn-sm {
+        @apply px-2 py-1 text-xs;
+    }
+    
+    .btn-danger {
+        @apply bg-red-600 hover:bg-red-700 text-white focus:ring-red-500;
+    }
+    
+    .btn-warning {
+        @apply bg-yellow-600 hover:bg-yellow-700 text-white focus:ring-yellow-500;
+    }
+    
+    .btn-outline {
+        @apply border-2 border-blue-600 bg-blue-600 bg-opacity-10 hover:bg-opacity-20 text-blue-400 hover:text-blue-300 focus:ring-blue-500 font-medium;
+    }
+    
+    .card {
+        @apply bg-gray-800 rounded-lg shadow-lg border border-gray-700;
+    }
+    
+    .form-input {
+        @apply w-full px-3 py-2 bg-gray-700 border border-gray-600 rounded-lg text-gray-100 placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent transition-colors duration-200;
+    }
+    
+    .form-label {
+        @apply block text-sm font-medium text-gray-300 mb-1;
+    }
+    
+    .form-error {
+        @apply text-red-400 text-sm mt-1;
+    }
+    
+    .nav-link {
+        @apply flex items-center px-3 py-2 text-sm font-medium rounded-md transition-colors duration-200;
+    }
+    
+    .nav-link:hover {
+        @apply bg-gray-700 text-gray-100;
+    }
+    
+    .nav-link.active {
+        @apply bg-blue-600 text-white;
+    }
+    
+    .badge {
+        @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+    }
+    
+    .badge-success {
+        @apply bg-green-900 text-green-300;
+    }
+    
+    .badge-warning {
+        @apply bg-yellow-900 text-yellow-300;
+    }
+    
+    .badge-danger {
+        @apply bg-red-900 text-red-300;
+    }
+    
+    .badge-info {
+        @apply bg-blue-900 text-blue-300;
+    }
+    
+    .badge-gray {
+        @apply bg-gray-700 text-gray-300;
+    }
+    
+    .table {
+        @apply min-w-full divide-y divide-gray-700;
+    }
+    
+    .table th {
+        @apply px-6 py-3 text-left text-xs font-medium text-gray-400 uppercase tracking-wider bg-gray-800;
+    }
+    
+    .table td {
+        @apply px-6 py-4 whitespace-nowrap text-sm text-gray-300;
+    }
+    
+    .table tr:hover {
+        @apply bg-gray-800;
+    }
+    
+    .notification {
+        @apply p-4 rounded-lg border-l-4 mb-3;
+    }
+    
+    .notification-success {
+        @apply bg-green-900 border-green-600 text-green-300;
+    }
+    
+    .notification-error {
+        @apply bg-red-900 border-red-600 text-red-300;
+    }
+    
+    .notification-warning {
+        @apply bg-yellow-900 border-yellow-600 text-yellow-300;
+    }
+    
+    .notification-info {
+        @apply bg-blue-900 border-blue-600 text-blue-300;
+    }
+    
+    .sidebar {
+        @apply fixed inset-y-0 left-0 z-50 w-64 bg-gray-800 transform transition-transform duration-300 ease-in-out lg:translate-x-0 lg:static lg:inset-0;
+    }
+    
+    .sidebar nav {
+        @apply mt-20;
+    }
+    
+    .main-content {
+        @apply lg:ml-64 min-h-screen;
+    }
+    
+    .item-card {
+        @apply bg-gray-800 rounded-lg overflow-hidden shadow-lg hover:shadow-xl transition-shadow duration-300 border border-gray-700;
+    }
+    
+    .item-card img {
+        @apply w-full h-48 object-cover;
+    }
+    
+    .item-card-content {
+        @apply p-4;
+    }
+    
+    .status-badge {
+        @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+    }
+    
+    .status-pending {
+        @apply bg-yellow-900 text-yellow-300;
+    }
+    
+    .status-approved {
+        @apply bg-green-900 text-green-300;
+    }
+    
+    .status-rejected {
+        @apply bg-red-900 text-red-300;
+    }
+    
+    .status-returned {
+        @apply bg-blue-900 text-blue-300;
+    }
+    
+    .status-overdue {
+        @apply bg-red-900 text-red-300;
+    }
+}
+
+@layer utilities {
+    .text-shadow {
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+    }
+    
+    .glass-effect {
+        @apply bg-gray-800 bg-opacity-80 backdrop-blur-sm;
+    }
+    
+    .gradient-border {
+        background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+        padding: 2px;
+    }
+    
+    .animate-fade-in {
+        animation: fadeIn 0.5s ease-in-out;
+    }
+    
+    .animate-slide-up {
+        animation: slideUp 0.3s ease-out;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    @apply bg-gray-900;
+}
+
+::-webkit-scrollbar-thumb {
+    @apply bg-gray-600 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-500;
+}
+
+/* Mobile menu */
+@media (max-width: 1024px) {
+    .sidebar {
+        @apply -translate-x-full;
+    }
+    
+    .sidebar.open {
+        @apply translate-x-0;
+    }
+    
+    .main-content {
+        @apply ml-0;
+    }
+}
+
+/* Loading spinner */
+.spinner {
+    border: 3px solid rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    border-top: 3px solid #3b82f6;
+    width: 24px;
+    height: 24px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Image preview */
+.image-preview {
+    @apply relative inline-block;
+}
+
+.image-preview img {
+    @apply rounded-lg shadow-lg max-w-full h-auto;
+}
+
+.image-preview .remove-btn {
+    @apply absolute top-2 right-2 bg-red-600 text-white rounded-full w-8 h-8 flex items-center justify-center hover:bg-red-700 transition-colors duration-200;
+}
+
+/* Dark mode transitions */
+* {
+    transition-property: background-color, border-color, color;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    transition-duration: 150ms;
+}
